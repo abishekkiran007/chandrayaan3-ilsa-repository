@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.env
+.venv
+venv/
+
+# Data files (too large for GitHub — add manually)
+data/ILSA/*.fits
+data/ILSA/*.fit
+data/ILSA/*.img
+data/ILSA/*.tab
+
+# Outputs 
+outputs/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ignore large ILSA data files
+data/

@@ -1,27 +1,27 @@
-# 🌕 Chandrayaan-3 — ILSA Data Repository
+#  Chandrayaan-3 — ILSA Data Repository
 
 An educational repository for exploring and analyzing **ILSA (Instrument for Lunar Seismic Activity)** data from ISRO's historic **Chandrayaan-3** mission.
 
 ---
 
-## 🛰️ About Chandrayaan-3
+##  About Chandrayaan-3
 
 Chandrayaan-3 is India's third lunar exploration mission, launched on **July 14, 2023**, successfully landing on the **lunar south pole on August 23, 2023** — making India the first country to achieve a soft landing at the Moon's south pole.
 
 ---
 
-## 📡 About ILSA
+##  About ILSA
 
 **ILSA (Instrument for Lunar Seismic Activity)** is a micro-electro-mechanical system (MEMS)-based seismometer mounted on the Vikram Lander.
 
-- 🌍 **First seismometer ever deployed on the Moon's south pole**
-- 🔍 Measures ground vibrations caused by natural moonquakes, meteorite impacts, and artificial events
-- 📅 On **August 26, 2023**, ILSA recorded a natural moonquake-like event
-- ⚡ Sensitivity: detects vibrations as small as a few nanometres
+-  **First seismometer ever deployed on the Moon's south pole**
+-  Measures ground vibrations caused by natural moonquakes, meteorite impacts, and artificial events
+-  On **August 26, 2023**, ILSA recorded a natural moonquake-like event
+-  Sensitivity: detects vibrations as small as a few nanometres
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 chandrayaan3-ilsa-repository/
@@ -42,11 +42,11 @@ chandrayaan3-ilsa-repository/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
-### 1. Clone the Repository
+### 1. Cloning the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/chandrayaan3-ilsa-repository.git
+git clone [https://github.com/abishekkiran007/chandrayaan3-ilsa-repository.git]
 cd chandrayaan3-ilsa-repository
 ```
 
@@ -55,8 +55,8 @@ cd chandrayaan3-ilsa-repository
 pip install -r requirements.txt
 ```
 
-### 3. Add Your ILSA Data
-- Download ILSA data from [ISSDC ISRO Data Repository](https://issdc.isro.gov.in)
+### 3. Adding ILSA Data
+- Download ILSA data from [ISSDC ISRO Data Repository](https://www.issdc.gov.in/isda.html)
 - Place the downloaded files inside `data/ILSA/`
 
 ### 4. Run the Analysis
@@ -73,15 +73,15 @@ This will automatically generate and save the following plots in `outputs/ILSA/`
 
 ---
 
-## 📊 Data Source
+##  Data Source
 
 All data is sourced from the **ISSDC (Indian Space Science Data Centre)** — ISRO's official data repository.
 
-🔗 https://issdc.isro.gov.in
+https://www.issdc.gov.in/isda.html
 
 ---
 
-## 🧰 Technologies Used
+##  Technologies Used
 
 - **Python 3.x**
 - **Pandas** — Data loading & manipulation
@@ -92,7 +92,7 @@ All data is sourced from the **ISSDC (Indian Space Science Data Centre)** — IS
 
 ---
 
-## 📊 Sample Outputs
+##  Sample Outputs
 
 Running `ilsa_analysis.py` produces:
 
@@ -102,21 +102,21 @@ Running `ilsa_analysis.py` produces:
 
 ---
 
-## 📚 Educational Purpose
+##  Educational Purpose
 
 This repository is created as part of a **MacroEdtech** educational project to help students explore real ISRO space mission data and learn scientific data analysis using Python.
 
 ---
 
-## 👤 Author
+##  Author
 
 **Abishek Devanand**
-- GitHub: [@abishek07d](https://github.com/abishek07d)
+- GitHub: -[@abishekkiran007](https://github.com/abishekkiran007)
 - Email: abishek07d@gmail.com
 
 ---
 
-## 📄 License
+##  License
 
 This project is open-source and available under the [MIT License](LICENSE).
 

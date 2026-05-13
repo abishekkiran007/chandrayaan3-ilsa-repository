@@ -111,7 +111,7 @@ This repository is created as part of a **MacroEdtech** educational project to h
 ##  Author
 
 **Abishek Devanand**
-- GitHub: -[@abishekkiran007](https://github.com/abishekkiran007)
+- GitHub: -(https://github.com/abishekkiran007)
 - Email: abishek07d@gmail.com
 
 ---

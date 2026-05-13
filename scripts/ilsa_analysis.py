@@ -50,7 +50,7 @@ def bandpass_filter(data: np.ndarray, lowcut: float, highcut: float,
 def plot_coarse_waveform(df: pd.DataFrame):
     set_plot_style()
     fig, axes = plt.subplots(3, 1, figsize=(15, 10), sharex=True)
-    fig.suptitle("🌕 ILSA — 3-Axis Coarse Acceleration\nChandrayaan-3 | ISRO  •  2023-08-27",
+    fig.suptitle(" ILSA — 3-Axis Coarse Acceleration\nChandrayaan-3 | ISRO  •  2023-08-27",
                  color="#F5C518", fontsize=14, fontweight="bold")
 
     time   = df[TIME_COL]
@@ -80,7 +80,7 @@ def plot_coarse_waveform(df: pd.DataFrame):
 def plot_fine_waveform(df: pd.DataFrame):
     set_plot_style()
     fig, axes = plt.subplots(3, 1, figsize=(15, 10), sharex=True)
-    fig.suptitle("🌕 ILSA — 3-Axis Fine Acceleration\nChandrayaan-3 | ISRO  •  2023-08-27",
+    fig.suptitle(" ILSA — 3-Axis Fine Acceleration\nChandrayaan-3 | ISRO  •  2023-08-27",
                  color="#F5C518", fontsize=14, fontweight="bold")
 
     time   = df[TIME_COL]
@@ -119,7 +119,7 @@ def plot_spectrogram(df: pd.DataFrame, fs: float):
 
     ax.set_ylabel("Frequency (Hz)", color="#C9D1D9")
     ax.set_xlabel("Time (s from start)", color="#C9D1D9")
-    ax.set_title("🌕 ILSA — Seismic Spectrogram (Z-Axis Coarse)\nChandrayaan-3 | ISRO",
+    ax.set_title(" ILSA — Seismic Spectrogram (Z-Axis Coarse)\nChandrayaan-3 | ISRO",
                  color="#F5C518", fontsize=13, fontweight="bold")
     ax.tick_params(colors="#8B949E")
 
@@ -153,7 +153,7 @@ def plot_event_detection(df: pd.DataFrame, threshold_sigma: float = 3.0):
 
     ax.set_xlabel("Time (UTC)", color="#C9D1D9")
     ax.set_ylabel("Z Fine Acceleration (m/s²)", color="#C9D1D9")
-    ax.set_title("🌕 ILSA — Seismic Event Detection (Z Fine Axis)\nChandrayaan-3 | ISRO",
+    ax.set_title(" ILSA — Seismic Event Detection (Z Fine Axis)\nChandrayaan-3 | ISRO",
                  color="#F5C518", fontsize=13, fontweight="bold")
     ax.legend(facecolor="#161B22", edgecolor="#30363D", labelcolor="#C9D1D9", fontsize=9)
     fig.autofmt_xdate()
@@ -180,7 +180,7 @@ def plot_sensor_temperature(df: pd.DataFrame):
 
     ax.set_xlabel("Time (UTC)", color="#C9D1D9")
     ax.set_ylabel("Temperature (raw ADC units)", color="#C9D1D9")
-    ax.set_title("🌕 ILSA — Sensor Temperature Over Time\nChandrayaan-3 | ISRO",
+    ax.set_title(" ILSA — Sensor Temperature Over Time\nChandrayaan-3 | ISRO",
                  color="#F5C518", fontsize=13, fontweight="bold")
     ax.legend(facecolor="#161B22", edgecolor="#30363D", labelcolor="#C9D1D9")
     fig.autofmt_xdate()
@@ -196,7 +196,7 @@ def plot_sensor_temperature(df: pd.DataFrame):
 def plot_dashboard(df: pd.DataFrame):
     set_plot_style()
     fig = plt.figure(figsize=(18, 12))
-    fig.suptitle("🌕 ILSA — Chandrayaan-3 Seismic Data Dashboard\nDate: 2023-08-27  |  ISRO",
+    fig.suptitle(" ILSA — Chandrayaan-3 Seismic Data Dashboard\nDate: 2023-08-27  |  ISRO",
                  color="#F5C518", fontsize=15, fontweight="bold")
 
     gs = gridspec.GridSpec(3, 2, figure=fig, hspace=0.45, wspace=0.3)
@@ -248,7 +248,7 @@ def plot_dashboard(df: pd.DataFrame):
         "Max |Fine Z|":   f"{df[FINE_Z].abs().max():.6f} m/s²",
     }
     y_pos = 0.95
-    ax6.text(0.05, y_pos, "📊 Data Statistics", color="#F5C518",
+    ax6.text(0.05, y_pos, " Data Statistics", color="#F5C518",
              fontsize=11, fontweight="bold", transform=ax6.transAxes)
     for key, val in stats.items():
         y_pos -= 0.13
@@ -269,13 +269,13 @@ def plot_dashboard(df: pd.DataFrame):
 
 # ── Main runner ─────────────────────────────────────────────────────────────────
 def run(filepath: str = None):
-    print("\n🌕 ILSA — Chandrayaan-3 Lunar Seismic Analysis")
+    print("\n ILSA — Chandrayaan-3 Lunar Seismic Analysis")
     print("=" * 50)
 
     df = load_ilsa(filepath)
     fs = estimate_sample_rate(df)
-    print(f"\n📡 Estimated sample rate: {fs} Hz")
-    print(f"📅 Time range: {df[TIME_COL].min()} → {df[TIME_COL].max()}")
+    print(f"\n Estimated sample rate: {fs} Hz")
+    print(f" Time range: {df[TIME_COL].min()} → {df[TIME_COL].max()}")
 
     # Print basic stats for all acceleration axes
     for col in [COARSE_X, COARSE_Y, COARSE_Z, FINE_X, FINE_Y, FINE_Z]:
@@ -289,8 +289,8 @@ def run(filepath: str = None):
     plot_sensor_temperature(df)
     plot_dashboard(df)
 
-    print("\n✅ All ILSA analysis complete!")
-    print("📁 Plots saved to outputs/ILSA/")
+    print("\n All ILSA analysis complete!")
+    print(" Plots saved to outputs/ILSA/")
 
 
 if __name__ == "__main__":

@@ -116,10 +116,4 @@ This repository is created as part of a **MacroEdtech** educational project to h
 
 ---
 
-##  License
-
-This project is open-source and available under the [MIT License](LICENSE).
-
----
-
 > *"The Moon is the first milestone on the road to the stars."* — Arthur C. Clarke

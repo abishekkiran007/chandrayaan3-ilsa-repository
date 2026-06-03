@@ -46,7 +46,7 @@ chandrayaan3-ilsa-repository/
 
 ### 1. Cloning the Repository
 ```bash
-git clone [https://github.com/abishekkiran007/chandrayaan3-ilsa-repository.git]
+git clone [https://github.com/abishek-07d/chandrayaan3-ilsa-repository.git]
 cd chandrayaan3-ilsa-repository
 ```
 
@@ -111,7 +111,7 @@ This repository is created as part of a **MacroEdtech** educational project to h
 ##  Author
 
 **Abishek Devanand**
-- GitHub: -(https://github.com/abishekkiran007)
+- GitHub: -(https://github.com/abishek-07d)
 - Email: abishek07d@gmail.com
 
 ---
